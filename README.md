@@ -34,12 +34,7 @@ That is:
 * `/* */` for multiline comments
 * `/** */` for multiline JSDoc Comments.
 
-The extension does not currently properly handle JSDoc comments.
-## Release Notes
-
-### 1.0.0
-
-Initial release of EasyComments
+The extension, currently, does not  properly handle JSDoc comments. 
 
   
 **Enjoy!**
